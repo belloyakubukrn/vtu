@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="9mobile">
+  <rect width="120" height="120" rx="24" fill="#006E51"/>
+  <text x="60" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">9mobile</text>
+  <circle cx="60" cy="88" r="8" fill="#00A651"/>
+</svg>

@@ -1,0 +1,15 @@
+# Deny direct web access to sensitive folders (Apache 2.4+)
+<IfModule mod_authz_core.c>
+    RedirectMatch 403 (?i)/config/
+    RedirectMatch 403 (?i)/storage/
+    RedirectMatch 403 (?i)/database/
+</IfModule>
+
+# Optional: hide directory listings
+Options -Indexes
+
+# PHP settings (if allowed by host)
+<IfModule mod_php.c>
+    php_value upload_max_filesize 10M
+    php_value post_max_size 10M
+</IfModule>
